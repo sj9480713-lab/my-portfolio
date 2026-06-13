@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Sakshi Jadhav</title>
+
+<style>
+.box{
+  width: 150px;
+  height: 150px;
+  background-color: purple;
+  margin: 20px auto;
+  transition: 1s;
+}
+
+.box:hover{
+  transform: scale(1.2);
+}
+body{
+  background-color: lightpink;
+}
+
+h1{
+  color: white;
+  background-color: purple;
+  text-align: center;
+  padding: 15px;
+}
+
+img{
+  border: 5px solid black;
+  border-radius: 50%;
+}
+
+table{
+  background-color: white;
+}
+img{
+  border: 3px solid black;
+  border-radius: 10px;
+  margin: 10px;
+  width: 150px;box-shadow: 5px 5px 10px gray;cursor: pointer;cursor: pointer;
+}
+button:hover{
+  background-color: orange;
+}
+#clock{
+  font-size: 40px;
+  text-align: center;
+  color: blue;
+  margin-top: 20px;
+}
+.box{
+  width: 150px;
+  height: 150px;
+  background-color: purple;
+  margin: 20px auto;
+  transition: 1s;
+}
+.container{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.box1{
+  width: 100px;
+  height: 100px;
+  background-color: red;
+}
+
+.box2{
+  width: 100px;
+  height: 100px;
+  background-color: blue;
+}
+
+.box3{
+  width: 100px;
+  height: 100px;
+  background-color: green;
+}
+@media(max-width:600px){
+
+h1{
+  font-size: 24px;
+}
+
+img{
+  width: 100px;
+}
+
+button{
+  width: 100%;
+}
+
+}
+.weather-box{
+  width: 250px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 2px solid black;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 5px 5px 10px gray;
+}
+6
+.product{
+  border: 2px solid black;
+  padding: 15px;
+  margin: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+button{
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+.shop{
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+<div class="shop">
+
+  <div class="product">
+    <h2>Headphones</h2>
+    <p>Price: ₹999</p>
+    <button>Buy Now</button>
+  </div>
+
+  <div class="product">
+    <h2>Smart Watch</h2>
+    <p>Price: ₹1999</p>
+    <button>Buy Now</button>
+  </div>
+
+.product{
+  width: 220px;
+  border: 2px solid black;
+  padding: 15px;
+  margin: 15px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 5px 5px 10px gray;
+}
+button{
+  padding: 10px 15px;
+  border-radius: 5px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Sakshi Jadhav</h1>
+
+<p>Namaskar! Maze nav Sakshi aahe. Mi HTML shikte aahe.</p>
+
+<hr>
+
+<h2>Maze Chhand</h2>
+
+<ul>
+  <li>Sketch Kadhane</li>
+  <li>Mehendi Kadhane</li>
+  <li>Cooking</li>
+</ul>
+
+<hr>
+
+<h2>Maza Photo</h2>
+
+<img src="photo.jpg" width="250">
+
+<hr>
+
+<a href="index.html">Home</a> |
+<a href="about.html">About</a> |
+<a href="contact.html">Contact</a>
+
+<br><br>
+<h2>My Shop</h2>
+
+<div class="product">
+  <h3>Headphones</h3>
+  <p>Price: ₹999</p>
+  <button>Buy Now</button>
+</div>
+
+<div class="product">
+  <h3>Smart Watch</h3>
+  <p>Price: ₹1999</p>
+  <button>Buy Now</button>
+</div>
+<button onclick="alert('Namaskar Sakshi!')">
+Click Me
+</button>
+<button onclick="alert('Namaskar Sakshi!')">
+Click Me
+</button>
+
+<br><br>
+
+<button onclick="document.body.style.backgroundColor='yellow'">
+Color Change
+</button>
+<hr>
+<button onclick="document.body.style.backgroundColor='lightgreen'">
+Green Color
+</button>
+<h2>Maze Shikshan</h2>
+<button onclick="let nav=prompt('Tumche nav taka'); alert('Namaskar ' + nav);">
+Nav Vichara
+</button>
+<button onclick="alert('Mi Web Developer Bananar!')">
+Maze Swapna
+<button onclick="let a=Number(prompt('Pahila number'));
+let b=Number(prompt('Dusra number'));
+alert('Berij = ' + (a+b));">
+Berij Kara
+</button>
+<br><br>
+
+<button onclick="
+let a = Number(prompt('Pahila number taka'));
+let b = Number(prompt('Dusra number taka'));
+alert('Vajabaki = ' + (a-b));
+">
+Vajabaki Kara
+</button>
+<br><br>
+
+<button onclick="
+let a = Number(prompt('Pahila number taka'));
+let b = Number(prompt('Dusra number taka'));
+alert('Gunakar = ' + (a*b));
+">
+Gunakar Kara
+</button>
+<br><br>
+
+<button onclick="
+let a = Number(prompt('Pahila number taka'));
+let b = Number(prompt('Dusra number taka'));
+alert('Bhagakar = ' + (a/b));
+">
+Bhagakar Kara
+</button>
+<br><br>
+
+<button onclick="
+let uttar = prompt('Bharatachi Rajdhani Konti?');
+
+if(uttar == 'Delhi'){
+  alert('Barobar Uttar! 🎉');
+}
+else{
+  alert('Chukicha Uttar!');
+}
+">
+Quiz Khela
+</button>
+<br><br>
+
+<button onclick="
+let score = 0;
+
+let q1 = prompt('Bharatachi Rajdhani Konti?');
+if(q1 == 'Delhi'){
+  score++;
+}
+
+let q2 = prompt('Maharashtrachi Rajdhani Konti?');
+if(q2 == 'Mumbai'){
+  score++;
+}
+
+alert('Tumcha Score = ' + score + '/2');
+">
+Big Quiz
+<br><br>
+
+<button onclick="
+let score = 0;
+
+let q1 = prompt('Bharatachi Rajdhani Konti?');
+if(q1 == 'Delhi'){
+  score++;
+}
+
+let q2 = prompt('Maharashtrachi Rajdhani Konti?');
+if(q2 == 'Mumbai'){
+  score++;
+}
+
+let q3 = prompt('Taj Mahal Kontya Shaharat Aahe?');
+if(q3 == 'Agra'){
+  score++;
+}
+
+let q4 = prompt('Indiacha Rashtriya Pakshi Konta?');
+if(q4 == 'Mor'){
+  score++;
+}
+
+let q5 = prompt('7 + 3 Kiti Hotat?');
+if(q5 == '10'){
+  score++;
+}
+
+alert('Tumcha Score = ' + score + '/5');
+">
+Super Quiz
+</button>
+</button>
+</button>
+<table border="1">
+<tr>
+  <th>Varsh</th>
+  <th>Class</th>
+</tr>
+
+<tr>
+  <td>2025</td>
+  <td>11th</td>
+</tr>
+
+<tr>
+  <td>2026</td>
+  <td>12th</td>
+</tr>
+</table>
+
+<h2>Majhe Skills</h2>
+
+<ul>
+  <li>HTML</li>
+  <li>CSS</li>
+  <li>Web Design</li>
+</ul>
+<h2>My Image Gallery</h2>
+
+<img src="IMG-20250925-WA0005~2.jpg" width="150">
+
+<img src="IMG-20250925-WA0005~2.jpg" width="150">
+
+<img src="IMG-20250925-WA0005~2.jpg" width="150">
+<h2>My Image Gallery</h2>
+
+<div style="text-align:center;">
+
+<img src="IMG-20250925-WA0005~2.jpg">
+
+<img src="IMG-20250925-WA0005~2.jpg">
+
+<img src="IMG-20250925-WA0005~2.jpg">
+
+</div>
+<h2>Login Page</h2>
+
+<input type="text" placeholder="Username">
+
+<br><br>
+
+<input type="password" placeholder="Password">
+
+<br><br>
+
+<button onclick="
+let user = prompt('Username taka');
+
+if(user == 'sakshi'){
+  alert('Login Successful');
+}
+else{
+  alert('Wrong Username');
+}
+">
+Login
+</button>
+<h2>Digital Calculator</h2>
+
+<input id="num1" type="number" placeholder="Pahila Number">
+
+<br><br>
+
+<input id="num2" type="number" placeholder="Dusra Number">
+
+<br><br>
+
+<button onclick="
+let a = Number(document.getElementById('num1').value);
+let b = Number(document.getElementById('num2').value);
+alert('Berij = ' + (a+b));
+">
+Add
+</button>
+<br><br>
+
+<button onclick="
+let a = Number(document.getElementById('num1').value);
+let b = Number(document.getElementById('num2').value);
+alert('Vajabaki = ' + (a-b));
+">
+Subtract
+</button>
+
+<button onclick="
+let a = Number(document.getElementById('num1').value);
+let b = Number(document.getElementById('num2').value);
+alert('Gunakar = ' + (a*b));
+">
+Multiply
+</button>
+
+<button onclick="
+let a = Number(document.getElementById('num1').value);
+let b = Number(document.getElementById('num2').value);
+alert('Bhagakar = ' + (a/b));
+">
+Divide
+</button>
+<h2>Digital Clock</h2>
+
+<div id="clock"></div>
+<script>
+
+function showTime(){
+
+let time = new Date();
+
+let hour = time.getHours();
+let minute = time.getMinutes();
+let second = time.getSeconds();
+
+document.getElementById("clock").innerHTML =
+hour + ":" + minute + ":" + second;
+
+}
+
+setInterval(showTime,1000);
+
+</script>
+<h2>Animation Demo</h2>
+
+<div class="box"></div>
+<hr>
+
+<h2>About Me</h2>
+<p>Namaskar! Maze nav Sakshi Jadhav aahe. Mi HTML, CSS ani JavaScript shikte aahe.</p>
+
+<h2>My Skills</h2>
+
+<ul>
+  <li>HTML</li>
+  <li>CSS</li>
+  <li>JavaScript</li>
+</ul>
+
+<h2>My Projects</h2>
+
+<ul>
+  <li>Personal Website</li>
+  <li>Image Gallery</li>
+  <li>Digital Calculator</li>
+  <li>Quiz Game</li>
+  <li>Digital Clock</li>
+</ul>
+
+<h2>Contact Me</h2>
+
+<p>Email: youremail@gmail.com</p>
+<h2>Timer</h2>
+
+<div id="timer">10</div>
+
+<button onclick="startTimer()">
+Start Timer
+</button>
+
+<script>
+
+let count = 10;
+
+function startTimer(){
+
+setInterval(function(){
+
+count--;
+
+document.getElementById("timer").innerHTML = count;
+
+},1000);
+
+}
+
+</script>
+<h2>Rock Paper Scissors</h2>
+
+<button onclick="
+let user = prompt('Rock, Paper ki Scissors?');
+
+let computer = 'Rock';
+
+if(user == computer){
+  alert('Draw');
+}
+else if(user == 'Paper'){
+  alert('You Win 🎉');
+}
+else{
+  alert('Computer Wins 🤖');
+}
+">
+Play Game
+</button>
+<h2>Flexbox Demo</h2>
+
+<div class="container">
+
+  <div class="box1"></div>
+
+  <div class="box2"></div>
+
+  <div class="box3"></div>
+
+</div>
+<h2>Functions Demo</h2>
+
+<button onclick="sayHello()">
+Click Me
+</button>
+
+<script>
+
+function sayHello(){
+  alert('Namaskar Sakshi!');
+}
+
+</script>
+<h2>Array Demo</h2>
+
+<button onclick="
+let fruits = ['Apple','Mango','Banana'];
+
+alert(fruits[0]);
+">
+Show Fruit
+</button>
+<h2>Loop Demo</h2>
+
+<button onclick="
+for(let i=1; i<=5; i++){
+  alert(i);
+}
+">
+Start Loop
+</button>
+<h2>My To-Do List</h2>
+
+<input id="task" type="text" placeholder="Task liha">
+
+<button onclick="addTask()">
+Add Task
+</button>
+
+<ul id="list">
+
+</ul>
+
+<script>
+  <h2>My To-Do List</h2>
+
+<input id="task" type="text" placeholder="Task liha">
+
+<button onclick="addTask()">
+Add Task
+</button>
+<button onclick="
+document.getElementById('list').innerHTML = '';
+">
+Clear All
+</button>
+<ul id="list"></ul>
+
+<script>
+
+function addTask(){
+
+let task = document.getElementById("task").value;
+
+document.getElementById("list").innerHTML +=
+"<li>" + task +
+" <button onclick='this.parentElement.remove()'>Delete</button></li>";
+
+document.getElementById("task").value = "";
+
+}
+
+</script>
+<h2>Weather App</h2>
+
+<div class="weather-box">
+
+<h3>Nagpur</h3>
+
+<p>🌤️ Sunny</p>
+
+<p>Temperature: 32°C</p>
+
+</div>
+<hr>
+
+<h1>Sakshi Jadhav</h1>
+
+<p>Frontend Web Developer</p>
+
+<h2>About Me</h2>
+
+<p>
+Mi HTML, CSS ani JavaScript shikte aahe.
+Mala website design ani web development madhye interest aahe.
+</p>
+
+<h2>Skills</h2>
+
+<ul>
+  <li>HTML</li>
+  <li>CSS</li>
+  <li>JavaScript</li>
+  <li>Responsive Design</li>
+</ul>
+
+<h2>Projects</h2>
+
+<ul>
+  <li>Calculator</li>
+  <li>Quiz Game</li>
+  <li>Image Gallery</li>
+  <li>Digital Clock</li>
+  <li>To-Do List App</li>
+</ul>
+
+<h2>Contact</h2>
+
+<p>Email: your-email@gmail.com</p>
+<h1>My Shop</h1>
+
+<div class="product">
+  <h2>Headphones</h2>
+  <p>Price: ₹999</p>
+  <button>Buy Now</button>
+</div>
+
+<div class="product">
+  <h2>Smart Watch</h2>
+  <p>Price: ₹1999</p>
+  <button>Buy Now</button>
+</div>
+
+<div class="product">
+  <h2>Mobile Cover</h2>
+  <p>Price: ₹299</p>
+  <button>Buy Now</button>
+</div>
+</body>
+</html>
